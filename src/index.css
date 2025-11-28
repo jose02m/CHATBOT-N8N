@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Scrollbar bonita */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7c9d1;
+  border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b0b2bb;
+}
+
+/* Burbuja de “está escribiendo…” */
+.typing-bubble {
+  @apply inline-flex items-center gap-1 px-3 py-2 rounded-2xl bg-transparent text-slate-600 text-xs shadow-sm;
+}
+
+.typing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  animation: typing-bounce 1s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing-bounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.3;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
